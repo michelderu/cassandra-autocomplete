@@ -211,7 +211,3 @@ Close Cassandra connection.
 - [ ] Multi-language support
 - [ ] Caching layer for frequently accessed prefixes
 - [ ] Performance metrics and monitoring
-
-## License
-
-MIT License
